@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Love Aggarwal | AI/ML Developer Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+
+<body>
+    <!-- Background Elements -->
+    <img class="image-gradient" src="gradient.png" alt="Background Gradient" />
+    <div class="layer-blur"></div>
+
+    <!-- Main Container -->
+    <div class="container">
+        <header>
+            <h1 data-aos="fade-down" data-aos-duration="1500" class="logo">Love Aggarwal</h1>
+            <nav>
+                <a data-aos="fade-down" data-aos-duration="1500" href="#skills">Skills</a>
+                <a data-aos="fade-down" data-aos-duration="2000" href="#experience">Experience</a>
+                <a data-aos="fade-down" data-aos-duration="2500" href="#about">About</a>
+                <a data-aos="fade-down" data-aos-duration="3000" href="#projects">Projects</a>
+            </nav>
+            <button data-aos="fade-down" data-aos-duration="1500" class="btn-signing">RESUME</button>
+        </header>
+
+        <main>
+            <div class="content">
+                <!-- Animated Tag -->
+                <div data-aos="fade-zoom-in"
+                data-aos-easing="ease-in-back"
+                data-aos-delay="300"
+                data-aos-offset="0"  data-aos-duration="1500" class="tag-box">
+                    <div class="tag">INTRODUCING LOVE AGGARWAL</div>
+                </div>
+
+                <!-- Heading -->
+                <h1 data-aos="fade-zoom-in"
+                data-aos-easing="ease-in-back"
+                data-aos-delay="300"
+                data-aos-offset="0"  data-aos-duration="2000">BUILDING TOMORROW WITH AI & ML</h1>
+
+                <!-- Intro Description -->
+                <p data-aos="fade-zoom-in"
+                data-aos-easing="ease-in-back"
+                data-aos-delay="300"
+                data-aos-offset="0"  data-aos-duration="2500" class="description">
+                    Welcome to my digital portfolio!<br>
+                    I'm a 3rd-year B.Tech student specializing in Computer Science and Engineering with a focus on
+                    Artificial Intelligence and Machine Learning. Driven by curiosity and innovation, I’m on a mission
+                    to build intelligent systems that solve real-world problems and shape the future.
+                    <br><br>
+                    Here, you’ll find a curated collection of my projects, technical skills, certifications, and
+                    experiences—all reflecting my dedication to mastering AI/ML technologies.
+                    Whether you're a recruiter, collaborator, or simply curious about my journey, I invite you to explore
+                    and connect!
+                    <br><br>
+                    Let’s build smarter solutions, together.
+                </p>
+
+                <!-- CTA Buttons -->
+                <div data-aos="fade-zoom-in"
+                data-aos-easing="ease-in-back"
+                data-aos-delay="300"
+                data-aos-offset="0"  data-aos-duration="3000" class="buttons">
+                    <a href="#projects" class="btn-get-started">Documentation &gt;</a>
+                    <a href="#contact" class="btn-signing-main">Get Started &gt;</a>
+                </div>
+            </div>
+        </main>
+        <div id="contact-form-modal" class="modal hidden">
+            <div class="modal-content" data-aos="zoom-in">
+                <span class="close-btn" onclick="toggleModal()">&times;</span>
+                <h2>Get in Touch</h2>
+                <form id="contact-form">
+                    <input type="text" placeholder="Your Name" required />
+                    <input type="email" placeholder="Your Email" required />
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+        </div>
+        <div class="robot-3d-wrapper">
+            <spline-viewer
+            data-aos="fade-zoom-in"
+                data-aos-easing="ease-in-back"
+                data-aos-delay="300"
+                data-aos-offset="0"  data-aos-duration="3000"
+              class="robot-3d"
+              url="https://prod.spline.design/Sz3ljQFFas9XcxDi/scene.splinecode">
+            </spline-viewer>
+          </div>
+          
+        </div>
+    <script type="module" src="https://unpkg.com/@splinetool/viewer@1.9.96/build/spline-viewer.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+    <script>
+        function toggleModal() {
+          const modal = document.getElementById("contact-form-modal");
+          modal.classList.toggle("hidden");
+        }
+      
+        // Add event listener to Spline viewer custom event
+        document.querySelector("spline-viewer").addEventListener("click", toggleModal);
+      </script>
+      
+</html>
